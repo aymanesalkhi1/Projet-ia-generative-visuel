@@ -1,0 +1,22 @@
+dataset: pneumoniamnist
+size: 64
+seed: 42
+batch_size: 32
+num_workers: 0
+latent_dim: 64
+n_classes: 2
+class_names:
+  - normal
+  - pneumonie
+rare_class: 0
+clf_epochs: 6
+cvae_epochs: 15
+cgan_epochs: 20
+lr_clf: 0.001
+lr_cvae: 0.001
+lr_g: 0.0002
+lr_d: 0.0002
+beta_kl: 0.001
+n_synth_balance: 2280
+n_eval_per_model: 624
+device: cpu
